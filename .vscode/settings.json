@@ -1,0 +1,15 @@
+{
+  "python.analysis.autoSearchPaths": true,
+  "python.analysis.extraPaths": [
+    "C:\\Users\\favas\\AppData\\Local\\slicer.org\\3D Slicer 5.12.4\\bin\\Python",
+    "C:\\Users\\favas\\AppData\\Local\\slicer.org\\3D Slicer 5.12.4\\lib\\Python\\Lib",
+    "C:\\Users\\favas\\AppData\\Local\\slicer.org\\3D Slicer 5.12.4\\lib\\site-packages",
+    "C:\\Users\\favas\\AppData\\Local\\slicer.org\\3D Slicer 5.12.4\\lib\\Slicer-5.12",
+    "C:\\Users\\favas\\AppData\\Local\\slicer.org\\3D Slicer 5.12.4\\lib\\Slicer-5.12\\qt-scripted-modules"
+  ],
+  "python.analysis.typeCheckingMode": "basic",
+  "python.analysis.useLibraryCodeForTypes": true,
+  "python.defaultInterpreterPath": "C:\\Users\\favas\\AppData\\Local\\slicer.org\\3D Slicer 5.12.4\\bin\\PythonSlicer.exe",
+  "python-envs.defaultEnvManager": "ms-python.python:system",
+  "ruff.importStrategy": "useBundled"
+}
